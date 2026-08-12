@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **DSA, DevOps, Typescript, React, React Native, esp32, expo, Three.js, expo gl, Supabase, postgresSQL**
 
-- 💬 Ask me about **System design, LINUX, Java, JavaScript, Obsidian, Firebase, SQL**
+- 💬 Ask me about **System design, System architecture, LINUX, Java, JavaScript, PHP, Kotlin, Firebase, SQL, Obsidian**
 
 - 📫 How to reach me **cuaresmaroniel27@gmail.com**
 

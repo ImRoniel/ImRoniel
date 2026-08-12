@@ -5,11 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=imroniel" alt="imroniel" /></a> </p>
 
-- 🔭 I’m currently working on [LocaleIQ](https://github.com/ImRoniel/LocaleIQ.git)
+- 🌱 I’m currently learning **DSA, DevOps, Typescript, React, React Native, esp32, expo, Three.js, expo gl, Supabase, postgresSQL**
 
-- 🌱 I’m currently learning **DSA, DevOps.**
-
-- 💬 Ask me about **System design, API, CI-CD, DSA, & LINUX.**
+- 💬 Ask me about **System design, LINUX, Java, JavaScript, Obsidian, Firebase, SQL**
 
 - 📫 How to reach me **cuaresmaroniel27@gmail.com**
 

@@ -4,9 +4,13 @@ on:
   schedule:
     - cron: '17 */6 * * *'
   push:
-    paths: ['scripts/update.mjs', '.github/workflows/profile.yml']
-permissions:
-  contents: write
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile.yml'
+permissions: {}
 concurrency:
   group: profile-art
   cancel-in-progress: false
@@ -14,13 +18,22 @@ jobs:
   refresh:
     if: github.ref_name == github.event.repository.default_branch && github.repository == 'ImRoniel/ImRoniel'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test
       - name: Render profile graphics
+        id: render
+        continue-on-error: true
         run: node scripts/update.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -28,11 +41,21 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
       - name: Commit changed graphics
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/{stats,snake,calendar,music}.svg
+          git add -- README.md assets/stats.svg assets/stats-mobile.svg assets/snake.svg assets/calendar.svg
+          if test -f assets/music.svg || git ls-files --error-unmatch assets/music.svg >/dev/null 2>&1; then
+            git add -A -- assets/music.svg
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile graphics"
-            git push
+            git push origin "HEAD:$DEFAULT_BRANCH"
           fi
+      - name: Report GitHub refresh failure
+        if: steps.render.outcome == 'failure'
+        run: |
+          echo "::error::GitHub refresh did not complete. Existing graphics were retained; inspect the render step."
+          exit 1

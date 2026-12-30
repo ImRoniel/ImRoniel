@@ -1,69 +1,86 @@
 <picture>
   <source media="(max-width: 680px)" srcset="./assets/phone.svg">
-  <img width="100%" src="./assets/hero.svg" alt="Roniel Cuaresma Carbon, full-stack developer in the Philippines. An innovator who builds systems for people.">
+  <img width="100%" src="./assets/hero.svg" alt="Roniel Cuaresma Carbon — Full-stack Developer &amp; Product Manager. MERN and REST APIs, web and mobile. Open to opportunities. An innovator who builds systems for people.">
 </picture>
 
-<p align="center"><a href="https://imroniel.vercel.app/">Portfolio ↗</a>　 ·　 <a href="https://www.linkedin.com/in/roniel-cuaresma-carbon-297255334/">LinkedIn ↗</a>　 ·　 <a href="mailto:cuaresmaroniel27@gmail.com">Email ↗</a></p>
+<p align="center"><a href="https://imroniel.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/roniel-cuaresma-carbon-297255334/">LinkedIn</a> · <a href="mailto:cuaresmaroniel27@gmail.com">Email</a></p>
 
-### `01 / $ cat about.md`
+I’m Roniel, a third-year BSIT student specializing in System Development in the Philippines. I build across the full stack and bring product management experience, from understanding a problem to shaping what ships. I’m interested in software engineering, product management, system administration and DevOps, and open to internships, employment, freelance work and open-source collaborations.
 
-## Listen. Sketch. Build.
+<sub>I think I am funny &amp; flirtatious.</sub>
 
-I’m Roniel, a third-year BSIT student specializing in System Development in the Philippines. As a full-stack developer and product manager, I work through the whole problem, from understanding what someone needs to designing the database and building the screen they’ll use.
+### Currently building
 
-I’m interested in software engineering and product management, and I’m exploring system administration and DevOps. I’m open to **internships, full-time roles, freelance work, and open-source collaboration**.
+**TorqueChain** — My private capstone, in early development: automotive modification tracking with blockchain and AI performance analytics. I handle full-stack development and product management.
 
-⚡ **Fun fact**　I think I am funny & flirtatious.
+**[Scripts](https://github.com/ImRoniel/scripts)** — A public collection of Bash scripts and developer utilities, including MERN project scaffolding and Figma design brief automation.
 
-### `02 / $ ls -la ~/projects`
+### Selected work
 
-<table>
-<tr><td width="29%"><img width="100%" src="./assets/leaf.svg" alt="LeafCheck AI"></td><td><strong>LeafCheck AI</strong> · In development<br><sub>Full-stack developer · Product manager</sub><p>I built the frontend and backend, integrated IoT sensors and AI plant scans, and wrote the documentation.</p><a href="https://github.com/ImRoniel/LeafCheck-AI">Repository ↗</a></td></tr>
-<tr><td width="29%"><img width="100%" src="./assets/aqua.svg" alt="AquaRoute"></td><td><strong>AquaRoute</strong> · In development<br><sub>Full-stack developer · Product manager</sub><p>I built the Android and web apps so passengers can follow ferry locations and check estimated arrival times.</p><a href="https://github.com/ImRoniel/AquaRoute-System-web">Web ↗</a>　<a href="https://github.com/ImRoniel/AquaRoute-System-app">Android ↗</a></td></tr>
-<tr><td width="29%"><img width="100%" src="./assets/care.svg" alt="CareSync"></td><td><strong>CareSync</strong> · In development<br><sub>Full-stack developer · Product manager</sub><p>I led the team and built the clinic workflows for scheduling, patient records, prescriptions and billing.</p><a href="https://github.com/ImRoniel/CareSync-System">Repository ↗</a></td></tr>
-</table>
+Three ongoing projects, from sensors to everyday services.
 
-**TorqueChain** · Private · Early development
+**[LeafCheck AI](https://github.com/ImRoniel/LeafCheck-AI)** · Plant health<br>Indoor plant monitoring with AI image assessment and ESP32 sensors. I built the frontend and backend, integrated sensors and plant scans, and wrote the documentation.<br><sub>React Native · Expo · Node.js · Express · PostgreSQL · MongoDB · ESP32</sub>
 
-For my capstone, I’m working on tracking automotive modifications with blockchain and analyzing vehicle performance with AI. I handle full-stack development and product management.
+<details>
+<summary>LeafCheck AI screenshot</summary>
 
-**[Scripts ↗](https://github.com/ImRoniel/scripts)** · Public
+<img src="./assets/projects/leaf.png" width="280" alt="LeafCheck AI mobile home screen with daily care tasks and plant cards; sensor readings are unavailable in this capture.">
 
-I write Bash scripts to automate everyday tasks. One sets up MERN projects. Another turns my answers into a design brief, copies it, and opens Figma.
-
-### `03 / $ list-tools`
-
-<p><strong>Web & mobile</strong><br><img height="30" alt="" src="https://skillicons.dev/icons?i=react,nextjs,kotlin"><br>React · Next.js · React Native · Expo · Android</p>
-
-<p><strong>Backend & data</strong><br><img height="30" alt="" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,supabase,firebase"><br>Node.js · Express · MongoDB · PostgreSQL · MySQL · Supabase · Firebase</p>
-
-<p><strong>Languages</strong><br><img height="30" alt="" src="https://skillicons.dev/icons?i=js,ts,java,php,kotlin,bash"><br>JavaScript · TypeScript · Java · PHP · Kotlin · Bash</p>
-
-<p><strong>Tools</strong><br><img height="30" alt="" src="https://skillicons.dev/icons?i=docker,git,postman,figma"><br>Docker · Git · Postman · Figma</p>
-
-<p><strong>Exploring</strong><br><img height="30" alt="" src="https://skillicons.dev/icons?i=linux,kubernetes,githubactions,prisma,py,tailwind"><br>Linux · Kubernetes · GitHub Actions · Prisma · Python · Tailwind CSS · ESP32</p>
-
-**Currently learning**　Scripting · System design · Blockchain · AI · Containerization
-
-### `04 / $ git log --stat`
-
-<img width="100%" src="./assets/stats.svg" alt="GitHub statistics">
-<img width="100%" src="./assets/snake.svg" alt="Animated contribution snake">
-
-<details open>
-<summary>Activity graph &amp; 3D contribution calendar</summary>
-<img width="100%" src="./assets/calendar.svg" alt="Weekly activity and 3D contribution calendar">
 </details>
 
-### `05 / $ now-playing`
+**AquaRoute** · Ferry tracking · [Web](https://github.com/ImRoniel/AquaRoute-System-web) / [Android](https://github.com/ImRoniel/AquaRoute-System-app)<br>I built the web and Android apps to help passengers follow ferry locations and check estimated arrival times.<br><sub>Kotlin · Jetpack Compose · Node.js · Express · EJS</sub>
 
-<img width="100%" src="./assets/music.svg" alt="Spotify last played">
+<details>
+<summary>AquaRoute screenshot</summary>
 
-### `06 / $ contact`
+<img src="./assets/projects/aqua.png" width="280" alt="AquaRoute Android home screen with fleet status, a ferry route and a link to the live map; a development capture.">
 
-## Let’s build something together.
+</details>
 
-[cuaresmaroniel27@gmail.com](mailto:cuaresmaroniel27@gmail.com) · [Portfolio](https://imroniel.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/roniel-cuaresma-carbon-297255334/)
+**[CareSync](https://github.com/ImRoniel/CareSync-System)** · Clinic workflows<br>I led the development team and built workflows that bring scheduling, patient records, prescriptions and billing into one clinic management system.<br><sub>PHP · MySQL · JavaScript</sub>
 
-`roniel@imroniel:~$ ▋`
+<details>
+<summary>CareSync screenshot</summary>
+
+<img src="./assets/projects/care.png" width="720" alt="CareSync public landing page in a local development browser, with sign-in and sign-up links. No patient records are shown.">
+
+</details>
+
+### Technologies
+
+**Frontend & mobile** · React, Next.js, React Native<br>**Backend** · Node.js, Express<br>**Data** · MongoDB, MySQL, PostgreSQL, Supabase<br>**Languages** · JavaScript, TypeScript, Java<br>**Tools** · Git, Docker, Figma, Postman
+
+<details>
+<summary>Applied experience &amp; experiments</summary>
+
+**Also used** · Expo, Kotlin, Android, PHP, Firebase, Bash and ESP32.
+
+**Experimenting with** · Linux, Kubernetes, GitHub Actions, Prisma, Python, Tailwind CSS, C++, AI, RAG, IoT and blockchain.
+
+</details>
+
+Currently learning: scripting, system design, blockchain, AI and containerization.
+
+### On GitHub
+
+<picture>
+  <source media="(max-width: 680px)" srcset="./assets/stats-mobile.svg">
+  <img width="100%" src="./assets/stats.svg" alt="GitHub public repository count and past-year commit, pull request and contribution totals. Snapshot date appears in the image.">
+</picture>
+
+<img width="100%" src="./assets/snake.svg" alt="A snake visits active days in my actual contribution grid, consumes their color, then lets the grid return. Reduced motion shows the complete grid.">
+
+<details>
+<summary>Activity graph &amp; 3D contribution calendar</summary>
+
+<img width="100%" src="./assets/calendar.svg" alt="Weekly contribution totals and a daily isometric contribution calendar, oldest weeks on the left.">
+
+</details>
+
+<!-- SPOTIFY:START -->
+<!-- SPOTIFY:END -->
+
+---
+
+`roniel@imroniel:~ ▋`
 
